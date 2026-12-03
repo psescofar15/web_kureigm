@@ -1,0 +1,204 @@
+:root {
+  --color-primario: #1e3a8a;
+  --color-secundario: #f59e0b;
+  --fondo: #f8fafc;
+  --texto: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-top: 0;
+}
+
+/* Encabezado y navegación con Flexbox */
+.encabezado {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.logo {
+  width: 64px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.navegacion {
+  background-color: var(--color-secundario);
+  padding: 12px 20px;
+}
+
+.navegacion ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.navegacion a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.bloque {
+  margin-bottom: 32px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.lista-servicios {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.lista-servicios > li {
+  flex: 1 1 280px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.tabla-contenedor {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.tabla-tarifas {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.tabla-tarifas th,
+.tabla-tarifas td {
+  border: 1px solid #cbd5e1;
+  padding: 12px 14px;
+  text-align: left;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.tabla-tarifas thead {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.tabla-tarifas tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.form-contenedor,
+.mapa-contenedor {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.form-contenedor iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 1100px;
+  border: 0;
+  display: block;
+}
+
+.mapa-contenedor iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 320px;
+  border: 0;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Pie de página */
+.pie {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.pie p {
+  margin: 6px 0;
+}
+
+/* Adaptabilidad móvil */
+@media (max-width: 768px) {
+  .encabezado {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navegacion ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .lista-servicios {
+    flex-direction: column;
+  }
+
+  .tabla-tarifas th,
+  .tabla-tarifas td {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .form-contenedor iframe {
+    height: 1350px;
+  }
+}
