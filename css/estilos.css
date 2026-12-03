@@ -1,0 +1,168 @@
+:root {
+  --color-primario: #1e3a8a;
+  --color-secundario: #f59e0b;
+  --fondo: #f8fafc;
+  --texto: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-top: 0;
+}
+
+/* Encabezado y navegación con Flexbox */
+.encabezado {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.logo {
+  width: 64px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.navegacion {
+  background-color: var(--color-secundario);
+  padding: 12px 20px;
+}
+
+.navegacion ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.navegacion a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.bloque {
+  margin-bottom: 32px;
+}
+
+.lista-servicios {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.lista-servicios > li {
+  flex: 1 1 280px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px;
+  height: 100%;
+}
+
+.tarjeta img,
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.tabla-tarifas {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabla-tarifas th,
+.tabla-tarifas td {
+  border: 1px solid #cbd5e1;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.tabla-tarifas thead {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.tabla-tarifas tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+form-contenedor {
+  width: 100%;
+}
+
+.form-contenedor iframe {
+  width: 100%;
+  height: 1100px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .form-contenedor iframe {
+    height: 1350px;
+  }
+}
+
+.pie {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.pie p {
+  margin: 6px 0;
+}
+
+@media (max-width: 768px) {
+  .encabezado {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navegacion ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .lista-servicios {
+    flex-direction: column;
+  }
+}
